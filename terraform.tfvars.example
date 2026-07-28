@@ -1,0 +1,11 @@
+aws_region                  = "us-east-1"
+metrics_table_name          = "mi_empresa_sec_metrics"
+security_events_table_name  = "mi_empresa_sec_events"
+mitre_table_name            = "mi_empresa_mitre_matrix"
+sqs_queue_name              = "mi-empresa-ai-queue"
+
+common_tags = {
+  Environment = "production"
+  ManagedBy   = "Terraform"
+  Owner       = "Security-Ops"
+}

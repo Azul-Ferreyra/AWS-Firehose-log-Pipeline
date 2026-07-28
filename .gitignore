@@ -1,0 +1,16 @@
+# Archivos de Terraform y directorios de trabajo
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash-*.*
+*.tfvars
+*.tfplan
+*.tftest.hcl
+.terraform.lock.hcl
+
+# Archivos de caché del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
